@@ -4,7 +4,8 @@ A UART transmitter in Verilog with a self-checking testbench.
 
 ## Status
 - [x] `uart_tx`: transmitter (8N1), parameterized baud divider
-- [ ] `uart_rx`: receiver
+- [x] `uart_rx`: receiver with input synchronizer and mid-bit sampling
+- [x] Loopback test (tx into rx), self-checking
 - [ ] Random verification environment
 - [ ] FPGA synthesis report
 
